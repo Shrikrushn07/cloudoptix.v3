@@ -1,0 +1,6 @@
+{
+  "name": "CloudOptiX",
+  "description": "AI-Driven Autonomous Multi-Cloud Resource & Workload Orchestrator across Cloud Provider A, Cloud Provider B, and Cloud Provider C",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
